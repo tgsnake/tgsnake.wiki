@@ -18,7 +18,7 @@ Snake.telegram.editMessage(chat_id,message_id,text,{...more})
 
 ### forwardMessages
 ```javascript
-Snake.telegram.editMessages(chat_id,from_chat_id,message_id,{...more})
+Snake.telegram.forwardMessages(chat_id,from_chat_id,message_id,{...more})
 ```
 `chat_id` : `number`  
 `from_chat_id` : `number`  
@@ -28,7 +28,7 @@ Snake.telegram.editMessages(chat_id,from_chat_id,message_id,{...more})
 
 ### getMessages
 ```javascript
-Snake.telegram.editMessage(chat_id,message_id)
+Snake.telegram.getMessages(chat_id,message_id)
 ```
 `chat_id` : `number`  
 `message_id` : `number[]`  
@@ -36,7 +36,7 @@ Snake.telegram.editMessage(chat_id,message_id)
 
 ### getMessagesViews
 ```javascript
-Snake.telegram.editMessage(chat_id,message_id,{...more})
+Snake.telegram.getMessagesViews(chat_id,message_id,{...more})
 ```
 `chat_id` : `number`  
 `message_id` : `number[]`  
