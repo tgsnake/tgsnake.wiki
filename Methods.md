@@ -5,6 +5,7 @@ Snake.telegram.deleteMessages(chat_id,message_id)
 `chat_id` : `number`  
 `message_id` : `number[]`  
 [shortcut](https://github.com/butthx/tgsnake/wiki/Shortcut#deletemessages)  
+
 ### editMessage
 ```javascript
 Snake.telegram.editMessage(chat_id,message_id,text,{...more})
@@ -14,6 +15,34 @@ Snake.telegram.editMessage(chat_id,message_id,text,{...more})
 `text` : `string`  
 `more` : `JSON Object` of [gramjs parameters](https://painor.gitbook.io/gramjs/working-with-messages/messages.editmessage#parameters)  
 [shortcut](https://github.com/butthx/tgsnake/wiki/Shortcut#editMessage)  
+
+### forwardMessages
+```javascript
+Snake.telegram.editMessages(chat_id,from_chat_id,message_id,{...more})
+```
+`chat_id` : `number`  
+`from_chat_id` : `number`  
+`message_id` : `number[]`  
+`more` : `JSON Object` of [gramjs parameters](https://painor.gitbook.io/gramjs/working-with-messages/messages.forwardmessages#parameters)  
+[shortcut](https://github.com/butthx/tgsnake/wiki/Shortcut#forwardMessages)  
+
+### getMessages
+```javascript
+Snake.telegram.editMessage(chat_id,message_id)
+```
+`chat_id` : `number`  
+`message_id` : `number[]`  
+[shortcut](https://github.com/butthx/tgsnake/wiki/Shortcut#getMessages)  
+
+### getMessagesViews
+```javascript
+Snake.telegram.editMessage(chat_id,message_id,{...more})
+```
+`chat_id` : `number`  
+`message_id` : `number[]`  
+`more` : `JSON Object` of [gramjs parameters](https://painor.gitbook.io/gramjs/working-with-messages/messages.getmessagesviews#parameters)  
+[shortcut](https://github.com/butthx/tgsnake/wiki/Shortcut#getMessagesViews)   
+
 ### sendMessage
 ```javascript
 Snake.telegram.sendMessage(chat_id,text,{...more})
